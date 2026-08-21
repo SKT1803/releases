@@ -39,14 +39,14 @@
 
 <br clear="right">
 
-Built for Python learners, data workflows, and machine learning experiments. Run locally with real time output, inline plots, and isolated runtimes.
+Built for Python learning, data workflows, machine learning, and interactive development. PyLab runs locally with persistent Python kernels, real-time output, workspace-based file management, and isolated Docker runtimes.
 
-Write code cells, add Markdown comments and images, upload data files, and choose a runtime  
-**Python (3.11), Base, ML, Deep (PyTorch), or Deep (TensorFlow/Keras)** with a matching resource preset.  
+Write and execute notebook cells, work with Python, Markdown, and text files, organize project files in persistent workspaces, upload datasets, and choose a runtime:  
+**Python (3.11), Base, Machine Learning, PyTorch CPU/GPU, or TensorFlow CPU/GPU**, with matching resource presets. 
 
-Run a single cell or **Run All**; kernels stay alive between runs, output streams back in **real time via WebSockets**, and plots are captured automatically and shown inline.
+Run a single cell or **Run All**; kernel state stays alive between executions, output streams back in **real time via WebSockets**, interactive input is supported during execution, and results are rendered directly inside the notebook.
 
-New UI features include a **light/dark/Neon theme switcher**, **system stats panel** (CPU/RAM/GPU activity), an improved **runtime dropdown with deep-learning profiles**, and **open/download** actions for working with existing notebooks.
+PyLab brings notebook execution, file and workspace workflows, development tools, runtime management, system monitoring, and import/export features together in one desktop environment.
 
 ---
 
